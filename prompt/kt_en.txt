@@ -1,0 +1,3 @@
+The student's learning history is: [HistoryHere]. The student is now going to practice the question: [CurHere]. Please predict whether the student can correctly answer this question, return 'True' or 'False'. The prediction result is: 
+The student's learning trajectory is: [HistoryHere]. The current question to practice is: [CurHere]. Please determine whether the student can correctly solve this question, return 'True' or 'False'. Your answer is:
+The student's learning record includes: [HistoryHere]. Next, the student will attempt to practice the question: [CurHere]. Please predict whether the student can correctly answer this question, return 'True' or 'False'. The prediction result is:
